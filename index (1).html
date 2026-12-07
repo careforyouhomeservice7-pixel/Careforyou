@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Care For You Home Service – Baby Care & Patient Care at Home</title>
+<meta name="description" content="Trained baby caretakers and patient attendants at your home. Tell us what you need and we will call you back.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Nunito+Sans:wght@400;600;700&display=swap">
+<style>
+:root{
+  --bg:#f3f8f7;--surface:#ffffff;--ink:#12302e;--muted:#4d6866;--brand:#0f6b66;--brand-ink:#ffffff;
+  --warm:#ffd36b;--warm-ink:#3b2a00;--line:#d5e5e2;--wa:#1faa59;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0c1f1e;--surface:#132b29;--ink:#e8f4f2;--muted:#9bb8b4;--brand:#4fc3b8;--brand-ink:#06201e;--warm:#ffd36b;--warm-ink:#3b2a00;--line:#244340;}}
+:root[data-theme="dark"]{--bg:#0c1f1e;--surface:#132b29;--ink:#e8f4f2;--muted:#9bb8b4;--brand:#4fc3b8;--brand-ink:#06201e;--warm:#ffd36b;--warm-ink:#3b2a00;--line:#244340;}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 "Nunito Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","Nunito Sans",system-ui,sans-serif;line-height:1.12;margin:0}
+a{color:inherit}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{padding:16px 0}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.logo{font-family:"Bricolage Grotesque",system-ui,sans-serif;font-weight:800;font-size:20px;text-decoration:none;display:flex;gap:8px;align-items:center}
+.logo i{width:30px;height:30px;border-radius:50% 50% 50% 8px;background:var(--brand);display:inline-block}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;border:0;font:700 17px "Nunito Sans",system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn.main{background:var(--brand);color:var(--brand-ink)}
+.btn.line{background:transparent;border:2px solid var(--brand);color:var(--ink)}
+.btn.wa{background:var(--wa);color:#fff}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--warm);outline-offset:2px}
+.hero{padding:28px 0 44px}
+.hero h1{font-size:clamp(34px,8vw,60px);font-weight:800;max-width:15ch}
+.hero p{font-size:19px;color:var(--muted);max-width:46ch;margin:18px 0 24px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.note{display:inline-block;background:var(--warm);color:var(--warm-ink);font-weight:700;padding:6px 14px;border-radius:999px;font-size:15px;margin-bottom:18px}
+section{padding:40px 0}
+h2{font-size:clamp(26px,5vw,38px);margin-bottom:8px}
+.sub{color:var(--muted);margin:0 0 24px;max-width:56ch}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.svc{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:22px}
+.svc:nth-child(2){border-radius:22px 22px 22px 4px}
+.svc h3{font-size:22px;margin-bottom:8px}
+.svc ul{margin:10px 0 0;padding-left:20px;color:var(--muted)}
+.trust{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.trust div{border-left:4px solid var(--brand);padding:4px 0 4px 14px}
+.trust b{display:block;font-size:18px}
+.trust span{color:var(--muted);font-size:15px}
+.steps{counter-reset:s;display:grid;gap:14px;padding:0;list-style:none;margin:0}
+.steps li{counter-increment:s;display:flex;gap:14px;align-items:flex-start}
+.steps li::before{content:counter(s);flex:none;width:34px;height:34px;border-radius:50%;background:var(--brand);color:var(--brand-ink);display:grid;place-items:center;font-weight:800}
+.formbox{background:var(--surface);border:1px solid var(--line);border-radius:26px;padding:24px;max-width:620px}
+label{display:block;font-weight:700;margin:14px 0 6px}
+input,select,textarea{width:100%;font:400 17px "Nunito Sans",system-ui,sans-serif;padding:13px 14px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+textarea{min-height:90px;resize:vertical}
+.err{color:#c0392b;font-size:15px;min-height:20px;margin:8px 0 0}
+@media (prefers-color-scheme:dark){.err{color:#ff8a7a}}
+.formbox .btn{width:100%;margin-top:12px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 18px;margin-bottom:10px}
+summary{font-weight:700;cursor:pointer}
+details p{margin:10px 0 0;color:var(--muted)}
+footer{padding:28px 0 90px;color:var(--muted);font-size:15px;border-top:1px solid var(--line)}
+.sticky{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:var(--surface);border-top:1px solid var(--line);display:flex;gap:10px;z-index:5}
+.sticky .btn{flex:1;min-height:46px;padding:0 10px;font-size:16px}
+@media (min-width:760px){.sticky{display:none}footer{padding-bottom:28px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#top"><i></i>Care For You</a>
+  <a class="btn line" href="#request" style="min-height:42px">Request care</a>
+</div></header>
+
+<main id="top">
+<div class="wrap hero">
+  <span class="note">Home service for families</span>
+  <h1>Gentle, trained care at your home.</h1>
+  <p>Baby caretakers and patient attendants who come to you. Tell us what you need and our team will call you back.</p>
+  <div class="cta">
+    <a class="btn main" href="#request">Request a caretaker</a>
+    <a class="btn wa" id="waTop" href="#">Chat on WhatsApp</a>
+  </div>
+</div>
+
+<section><div class="wrap">
+  <h2>Choose the care you need</h2>
+  <p class="sub">Day, night or full-time. Short or long term.</p>
+  <div class="grid">
+    <div class="svc"><h3>Baby care</h3><p>A calm, experienced caretaker for your newborn or little one.</p>
+      <ul><li>Feeding, bathing and diaper care</li><li>Sleep routine and play</li><li>Newborn and mother support</li></ul></div>
+    <div class="svc"><h3>Patient care</h3><p>A trained attendant for a family member who needs help at home.</p>
+      <ul><li>Medicine reminders and vitals</li><li>Bed care, hygiene and mobility</li><li>Post-surgery and elderly care</li></ul></div>
+    <div class="svc"><h3>Day, night or live-in</h3><p>Pick the hours that suit your family.</p>
+      <ul><li>8, 12 or 24 hour shifts</li><li>Daily, weekly or monthly</li><li>Replacement if your caretaker is away</li></ul></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Why families trust us</h2>
+  <p class="sub">You are inviting someone into your home. We take that seriously.</p>
+  <div class="trust">
+    <div><b>Verified staff</b><span>Identity and background checked</span></div>
+    <div><b>Trained caretakers</b><span>Skilled in baby and patient care</span></div>
+    <div><b>Fast callback</b><span>We contact you after your request</span></div>
+    <div><b>Right match</b><span>Staff chosen for your family's needs</span></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>How it works</h2>
+  <p class="sub">Three simple steps.</p>
+  <ol class="steps">
+    <li><div><b>Send your request.</b><br><span style="color:var(--muted)">Fill the short form or message us on WhatsApp.</span></div></li>
+    <li><div><b>We call you back.</b><br><span style="color:var(--muted)">We confirm timing, location and needs.</span></div></li>
+    <li><div><b>Your caretaker arrives.</b><br><span style="color:var(--muted)">A suitable caretaker starts at your home.</span></div></li>
+  </ol>
+</div></section>
+
+<section id="request"><div class="wrap">
+  <h2>Request a caretaker</h2>
+  <p class="sub">Takes one minute. Your request opens in WhatsApp so our team receives it right away.</p>
+  <div class="formbox">
+    <div id="formArea">
+      <label for="name">Your name</label>
+      <input id="name" autocomplete="name">
+      <label for="phone">Phone number</label>
+      <input id="phone" type="tel" inputmode="tel" autocomplete="tel">
+      <label for="svc">Care needed</label>
+      <select id="svc">
+        <option>Baby care</option><option>Patient care</option><option>Elderly care</option><option>Post-surgery care</option><option>Newborn and mother care</option>
+      </select>
+      <label for="shift">Shift</label>
+      <select id="shift">
+        <option>Day (8 hours)</option><option>Day (12 hours)</option><option>Night</option><option>24 hours / live-in</option>
+      </select>
+      <label for="area">Your area or city</label>
+      <input id="area" autocomplete="address-level2">
+      <label for="msg">Anything we should know (optional)</label>
+      <textarea id="msg"></textarea>
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn wa" id="send" type="button">Send request on WhatsApp</button>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Questions families ask</h2>
+  <details><summary>How fast will you contact me?</summary><p>Our team calls you back after your request to confirm details.</p></details>
+  <details><summary>Can I choose day or night care?</summary><p>Yes. Pick day, night or 24 hour live-in care in the request form.</p></details>
+  <details><summary>Do you cover short-term needs?</summary><p>Yes. We support a few days, weeks or long-term care.</p></details>
+  <details><summary>What if the caretaker cannot come?</summary><p>Tell us and we will arrange a replacement.</p></details>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <b>Care For You Home Service</b><br>
+  Baby care and patient care at home. For care requests from families only.
+</div></footer>
+
+<div class="sticky">
+  <a class="btn main" id="callBtn" href="#">Call us</a>
+  <a class="btn wa" id="waBtn" href="#">WhatsApp</a>
+</div>
+
+<script>
+/* EDIT THESE TWO LINES: country code + number, digits only */
+var WA_NUMBER = "917208266175";
+var CALL_NUMBER = "+917208266175";
+
+var hi = encodeURIComponent("Hello Care For You, I need a caretaker for my family.");
+var wa = "https://wa.me/" + WA_NUMBER + "?text=" + hi;
+["waTop","waBtn"].forEach(function(id){var a=document.getElementById(id);a.href=wa;a.target="_blank";a.rel="noopener"});
+document.getElementById("callBtn").href = "tel:" + CALL_NUMBER;
+
+document.getElementById("send").addEventListener("click", function(){
+  var v = function(id){return document.getElementById(id).value.trim()};
+  var err = document.getElementById("err");
+  if(!v("name")){err.textContent="Please enter your name.";return}
+  if(v("phone").replace(/\D/g,"").length < 7){err.textContent="Please enter a valid phone number.";return}
+  if(!v("area")){err.textContent="Please enter your area or city.";return}
+  err.textContent="";
+  var t = "New care request\n" +
+    "Name: " + v("name") + "\nPhone: " + v("phone") + "\nCare needed: " + v("svc") +
+    "\nShift: " + v("shift") + "\nArea: " + v("area") + (v("msg") ? "\nDetails: " + v("msg") : "");
+  window.open("https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(t), "_blank", "noopener");
+});
+</script>
+</body>
+</html>
